@@ -2,7 +2,9 @@
 
 > **Kết nối dòng vốn, nâng tầm khát vọng**
 
-Trang giới thiệu và bản demo tương tác cho **AnFund** — ý tưởng về một sàn đấu giá vốn hai chiều cho thị trường Việt Nam.
+Trang giới thiệu và bản demo tương tác cho **AnFund** — ý tưởng về một sàn đấu giá vốn hai chiều cho thị trường Việt Nam. Mã nguồn mở theo giấy phép Apache-2.0.
+
+[English](README.en.md)
 
 > [!IMPORTANT]
 > **AnFund hiện là ý tưởng / nền tảng giới thiệu sản phẩm.** Không phải ngân hàng, công ty tài chính hay tổ chức tín dụng. Không trực tiếp cấp tín dụng, không nhận tiền gửi, không xử lý giao dịch tiền thật. Bản demo tại `/demo` chạy hoàn toàn bằng dữ liệu mẫu trong bộ nhớ trình duyệt.
@@ -117,3 +119,11 @@ Bảng màu: navy `#0A2D5E` · teal `#0A8B8D` · gold `#F2B233`
 Đẩy lên `main` là Vercel tự build và deploy. Không cần `vercel.json`, không cần biến môi trường — ứng dụng không phụ thuộc biến môi trường nào.
 
 Nitro tự nhận diện nền tảng: trên Vercel dùng preset `vercel`, ở local dùng `node` (nhờ đó `npm run preview` chạy được).
+
+## Đóng góp
+
+Mọi đóng góp bằng tiếng Việt hoặc tiếng Anh đều được chào đón — xem [CONTRIBUTING.md](CONTRIBUTING.md). Lớp AI dự kiến xây trên Claude (Anthropic) — xem [docs/AI-ARCHITECTURE.md](docs/AI-ARCHITECTURE.md).
+
+## Giấy phép
+
+Mã nguồn: [Apache-2.0](LICENSE). Tên AnFund, logo và bộ nhận diện "Rồng Việt" **không** thuộc phạm vi giấy phép này — xem [TRADEMARK.md](TRADEMARK.md).
